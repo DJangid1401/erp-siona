@@ -1,4 +1,4 @@
-import { Calendar, Factory, LayoutDashboard, Package, ShoppingBag } from "lucide-react";
+import { Calendar, ClipboardList, Factory, LayoutDashboard, Package, ShoppingBag } from "lucide-react";
 
 export const COMPANIES = [
   {
@@ -13,6 +13,7 @@ export const COMPANIES = [
 
 export const WORKSPACES = [
   { id: "Dashboard", title: "Dashboard", desc: "Siona Plasto executive overview & live KPIs.", icon: LayoutDashboard },
+  { id: "Orders", title: "Vilaano Orders", desc: "Incoming Vilaano production orders & 9-step updates.", icon: ClipboardList },
   { id: "Inventory", title: "Inventory & QR", desc: "Multi-SKU bag packing, branch transfers & dispatch.", icon: Package },
   { id: "Production", title: "Production", desc: "BOMs, production orders, 25kg bag yield.", icon: Factory },
   { id: "Meetings", title: "Meetings", desc: "Factory Production Sync & Siona alerts.", icon: Calendar },

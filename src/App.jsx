@@ -2,11 +2,13 @@ import React, { useState } from "react";
 import { Menu } from "lucide-react";
 import Sidebar from "@/components/erp/Sidebar";
 import DashboardPage from "@/routes/_authed/index";
+import SionaOrdersModule from "@/components/orders/SionaOrdersModule";
 import InventoryPage from "@/routes/_authed/inventory";
 import MeetingsPage from "@/pages/MeetingsPage";
 
 const ROUTE_TITLES = {
   Dashboard: "Siona Plasto Dashboard",
+  Orders: "Incoming Vilaano Orders",
   Inventory: "Siona Plasto Inventory & QR",
   Production: "Siona Plasto Production",
   Meetings: "Siona Plasto Meetings",
@@ -47,6 +49,7 @@ export default function App() {
 
         <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 lg:px-8">
           {activeRoute === "Dashboard" && <DashboardPage onNavigate={setActiveRoute} />}
+          {activeRoute === "Orders" && <SionaOrdersModule />}
           {(activeRoute === "Inventory" || activeRoute === "Production") && <InventoryPage />}
           {activeRoute === "Meetings" && <MeetingsPage />}
         </main>
